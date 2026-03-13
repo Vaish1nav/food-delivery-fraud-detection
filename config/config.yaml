@@ -1,0 +1,23 @@
+project:
+  name: "Food Delivery Fraud Detection System"
+  version: "1.0.0"
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "fraud_analytics_db"
+  user: "your_user"
+  password: "your_pass"
+
+fraud_thresholds:
+  high_refund_rate: 0.40
+  coupon_abuse_accounts: 3
+  max_orders_per_hour: 5
+  new_account_order_value: 800
+  min_delivery_time_minutes: 5
+
+risk_score_bands:
+  low: [0, 30]
+  medium: [31, 60]
+  high: [61, 80]
+  critical: [81, 100]

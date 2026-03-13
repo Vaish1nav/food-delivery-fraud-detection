@@ -1,0 +1,5 @@
+alert_type,severity,count,message,top_user,top_city,risk_score,triggered_at
+critical_user_detected,HIGH,5,5 CRITICAL risk users detected,Luke Rama,Pune,100.00,2026-03-13 19:07:38
+refund_rate_breach,HIGH,59,59 users with refund rate above 60%,,,,2026-03-13 19:07:38
+promo_abuse_detected,MEDIUM,712,712 users in promo abuse rings,,,,2026-03-13 19:07:38
+gps_spoof_detected,MEDIUM,78,78 users with suspicious delivery times,,,,2026-03-13 19:07:38

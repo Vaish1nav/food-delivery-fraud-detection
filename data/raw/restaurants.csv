@@ -1,0 +1,201 @@
+restaurant_id,name,city,cuisine_type,avg_rating,is_active
+REST2000,"Nair, Bhardwaj and Tata Kitchen",Chennai,Burgers,3.2,1
+REST2001,Rege Ltd Kitchen,Mumbai,Chinese,4.0,1
+REST2002,Sekhon-Gopal Kitchen,Bengaluru,Biryani,3.8,0
+REST2003,Pall-Bala Kitchen,Delhi,Burgers,3.6,1
+REST2004,"Parsa, Raj and Srinivas Kitchen",Delhi,Burgers,4.4,1
+REST2005,"Ben, Mane and Shenoy Kitchen",Pune,South Indian,3.9,1
+REST2006,Lanka-Prasad Kitchen,Hyderabad,Biryani,4.4,1
+REST2007,"Vig, Prabhakar and Sharma Kitchen",Delhi,Pizza,3.4,1
+REST2008,Saini Inc Kitchen,Hyderabad,Chinese,3.9,1
+REST2009,Setty-Tailor Kitchen,Hyderabad,Street Food,4.5,1
+REST2010,Chowdhury-Morar Kitchen,Mumbai,South Indian,4.1,1
+REST2011,Gola-Kala Kitchen,Bengaluru,South Indian,3.1,1
+REST2012,"Jha, Dara and Sen Kitchen",Chennai,Chinese,3.3,0
+REST2013,"Natt, Dhingra and Dubey Kitchen",Bengaluru,Pizza,4.4,0
+REST2014,"Buch, Varkey and Konda Kitchen",Bengaluru,Street Food,4.6,0
+REST2015,"Peri, Pillai and Brahmbhatt Kitchen",Mumbai,Desserts,3.9,1
+REST2016,Grover PLC Kitchen,Chennai,Street Food,4.3,1
+REST2017,"Ahuja, Hegde and Ganesan Kitchen",Pune,North Indian,3.8,1
+REST2018,"Morar, Gupta and Mallick Kitchen",Pune,Pizza,4.2,1
+REST2019,Kumer-Sibal Kitchen,Hyderabad,Burgers,4.4,1
+REST2020,Nayar and Sons Kitchen,Bengaluru,Street Food,3.1,0
+REST2021,Chaudhari Ltd Kitchen,Mumbai,Chinese,4.5,0
+REST2022,Nori-Murty Kitchen,Delhi,Desserts,3.9,0
+REST2023,Shanker Group Kitchen,Hyderabad,South Indian,4.4,1
+REST2024,Vig-Datta Kitchen,Pune,Burgers,3.2,0
+REST2025,"Bal, Goel and Sanghvi Kitchen",Chennai,Chinese,4.5,1
+REST2026,Bakshi-Dewan Kitchen,Bengaluru,North Indian,5.0,0
+REST2027,Barad-Char Kitchen,Pune,Desserts,4.1,1
+REST2028,"Dhaliwal, Gopal and Barad Kitchen",Mumbai,Street Food,3.7,1
+REST2029,Prashad-Patla Kitchen,Mumbai,South Indian,3.1,0
+REST2030,"Chowdhury, Dass and Kale Kitchen",Chennai,North Indian,3.5,1
+REST2031,Karnik-Thaker Kitchen,Bengaluru,North Indian,3.9,1
+REST2032,Kaul-D’Alia Kitchen,Mumbai,North Indian,3.8,1
+REST2033,Sarraf Group Kitchen,Chennai,Pizza,4.5,1
+REST2034,"Agate, Comar and Rama Kitchen",Mumbai,Biryani,3.5,1
+REST2035,Gopal-Patla Kitchen,Chennai,Burgers,3.5,1
+REST2036,Rege-Gola Kitchen,Pune,Pizza,3.8,1
+REST2037,Sankaran-Kala Kitchen,Bengaluru,Chinese,4.3,0
+REST2038,"Chauhan, Mukherjee and Goel Kitchen",Chennai,Street Food,3.1,1
+REST2039,Pandit LLC Kitchen,Pune,Desserts,4.6,1
+REST2040,"Dutta, Master and Doshi Kitchen",Pune,Desserts,3.8,1
+REST2041,"Shenoy, Sidhu and Talwar Kitchen",Hyderabad,Chinese,4.5,0
+REST2042,"Gola, Prakash and Gala Kitchen",Mumbai,Pizza,3.6,1
+REST2043,"Yadav, Sawhney and Seshadri Kitchen",Hyderabad,North Indian,4.1,0
+REST2044,"Varkey, Aurora and Nanda Kitchen",Chennai,Chinese,3.8,1
+REST2045,"Sampath, Bhavsar and Prabhu Kitchen",Mumbai,Burgers,4.3,0
+REST2046,Kuruvilla PLC Kitchen,Delhi,South Indian,4.1,1
+REST2047,Nanda-Mangal Kitchen,Bengaluru,Biryani,3.8,1
+REST2048,"Ravel, Dass and Bhat Kitchen",Bengaluru,Pizza,4.6,1
+REST2049,"Vaidya, Rout and Mani Kitchen",Hyderabad,Pizza,4.7,1
+REST2050,Nanda Inc Kitchen,Delhi,North Indian,3.4,1
+REST2051,Sura Ltd Kitchen,Pune,South Indian,4.5,0
+REST2052,Solanki LLC Kitchen,Mumbai,Pizza,3.8,1
+REST2053,Deol-Sethi Kitchen,Chennai,Burgers,4.6,0
+REST2054,Pingle-Bhagat Kitchen,Hyderabad,Burgers,3.6,1
+REST2055,"Acharya, Dugal and Sawhney Kitchen",Chennai,Street Food,3.9,0
+REST2056,Lalla PLC Kitchen,Delhi,Pizza,3.7,0
+REST2057,Sharma LLC Kitchen,Bengaluru,Pizza,4.5,1
+REST2058,Mahal-Batta Kitchen,Delhi,Desserts,3.6,1
+REST2059,Deep-Kakar Kitchen,Delhi,Pizza,3.8,1
+REST2060,"D’Alia, Zacharia and Shroff Kitchen",Hyderabad,Burgers,3.5,0
+REST2061,"Palan, Dutt and Yadav Kitchen",Pune,Street Food,3.9,1
+REST2062,"Tandon, Bora and Chatterjee Kitchen",Mumbai,Chinese,4.4,0
+REST2063,Chada-Keer Kitchen,Mumbai,North Indian,4.0,1
+REST2064,Dhaliwal Group Kitchen,Pune,North Indian,4.5,0
+REST2065,"Ravel, Sur and Solanki Kitchen",Mumbai,Pizza,3.1,1
+REST2066,Jhaveri-Sankaran Kitchen,Bengaluru,Pizza,4.0,1
+REST2067,Mitter and Sons Kitchen,Bengaluru,Street Food,4.3,1
+REST2068,"Sibal, De and Wali Kitchen",Bengaluru,Desserts,3.0,1
+REST2069,Garde LLC Kitchen,Chennai,Biryani,3.0,0
+REST2070,Brahmbhatt Ltd Kitchen,Mumbai,South Indian,4.8,1
+REST2071,Mammen Ltd Kitchen,Mumbai,Pizza,4.2,1
+REST2072,Mohanty Inc Kitchen,Delhi,Biryani,4.6,1
+REST2073,Kala PLC Kitchen,Delhi,Desserts,3.9,1
+REST2074,Anand-Patil Kitchen,Pune,Pizza,3.6,1
+REST2075,Krishnan LLC Kitchen,Pune,North Indian,3.2,0
+REST2076,Mitra Group Kitchen,Hyderabad,Street Food,3.1,1
+REST2077,Karan-Solanki Kitchen,Pune,Chinese,3.2,0
+REST2078,"Ramachandran, Venkatesh and Tiwari Kitchen",Pune,Burgers,4.1,1
+REST2079,Kalla Ltd Kitchen,Chennai,North Indian,3.5,0
+REST2080,Sawhney-Agarwal Kitchen,Delhi,North Indian,4.8,1
+REST2081,"Dash, Kar and Khare Kitchen",Chennai,North Indian,3.4,1
+REST2082,Rout Ltd Kitchen,Bengaluru,Pizza,4.2,0
+REST2083,Nigam Ltd Kitchen,Bengaluru,Biryani,3.3,1
+REST2084,"Kaur, Vasa and Sharma Kitchen",Chennai,Desserts,4.4,1
+REST2085,Prakash-Sarin Kitchen,Hyderabad,Chinese,4.6,1
+REST2086,"Atwal, Sengupta and Arya Kitchen",Chennai,Burgers,3.1,0
+REST2087,Sarraf and Sons Kitchen,Mumbai,South Indian,3.7,0
+REST2088,Mohan PLC Kitchen,Delhi,North Indian,4.3,0
+REST2089,Shankar LLC Kitchen,Hyderabad,Pizza,3.7,0
+REST2090,"Bajwa, Palla and Oommen Kitchen",Hyderabad,Chinese,4.4,0
+REST2091,"Sant, Dani and Iyer Kitchen",Bengaluru,Biryani,4.6,1
+REST2092,Acharya Ltd Kitchen,Bengaluru,Biryani,3.3,1
+REST2093,Dasgupta Inc Kitchen,Pune,Desserts,3.6,1
+REST2094,Chandran Inc Kitchen,Bengaluru,North Indian,4.9,0
+REST2095,Raja and Sons Kitchen,Delhi,Biryani,3.2,1
+REST2096,Natarajan Group Kitchen,Mumbai,Desserts,3.9,0
+REST2097,Mallick-Maharaj Kitchen,Bengaluru,North Indian,3.2,1
+REST2098,"Verma, Bose and Vyas Kitchen",Chennai,Burgers,4.7,1
+REST2099,Srivastava-Lata Kitchen,Delhi,Desserts,3.8,1
+REST2100,Tata and Sons Kitchen,Pune,Pizza,4.1,1
+REST2101,Basu PLC Kitchen,Pune,Desserts,3.3,1
+REST2102,Singhal-Nagarajan Kitchen,Delhi,Biryani,4.0,1
+REST2103,Aggarwal-Jayaraman Kitchen,Mumbai,Desserts,3.6,1
+REST2104,"Mani, Balay and Keer Kitchen",Hyderabad,South Indian,3.7,1
+REST2105,Chana Group Kitchen,Pune,Street Food,4.2,1
+REST2106,Chandran-Kuruvilla Kitchen,Hyderabad,South Indian,3.3,1
+REST2107,Kapur-Dube Kitchen,Hyderabad,Burgers,4.7,0
+REST2108,"Chhabra, Vora and Dutt Kitchen",Delhi,Street Food,3.7,1
+REST2109,"Choudhry, Kashyap and Goyal Kitchen",Delhi,Burgers,4.2,1
+REST2110,"Talwar, Oza and Bhandari Kitchen",Hyderabad,Burgers,3.4,0
+REST2111,Walla-Lalla Kitchen,Delhi,Biryani,4.5,0
+REST2112,"Agate, Lanka and Keer Kitchen",Chennai,Pizza,3.7,1
+REST2113,"Aggarwal, Chokshi and Patla Kitchen",Hyderabad,Burgers,3.2,1
+REST2114,Palla-Shankar Kitchen,Chennai,Chinese,4.4,1
+REST2115,Kurian Inc Kitchen,Pune,Street Food,4.9,1
+REST2116,Barad LLC Kitchen,Hyderabad,Biryani,4.7,1
+REST2117,"Zacharia, Kannan and Bumb Kitchen",Hyderabad,Street Food,3.3,1
+REST2118,Lala-Kapur Kitchen,Mumbai,Biryani,4.3,0
+REST2119,"Narula, Bains and Dube Kitchen",Hyderabad,South Indian,3.9,0
+REST2120,Desai-Konda Kitchen,Chennai,Desserts,4.1,0
+REST2121,Bora-Som Kitchen,Chennai,North Indian,4.6,1
+REST2122,"Devi, Shenoy and Amble Kitchen",Pune,South Indian,3.2,1
+REST2123,Bhattacharyya-Anne Kitchen,Pune,Burgers,3.3,1
+REST2124,"Grewal, Yadav and Raval Kitchen",Chennai,Desserts,4.9,1
+REST2125,"Kakar, Magar and Viswanathan Kitchen",Hyderabad,South Indian,3.0,1
+REST2126,Warrior-Gola Kitchen,Mumbai,Pizza,3.9,0
+REST2127,Kala LLC Kitchen,Hyderabad,Chinese,3.7,1
+REST2128,Talwar-Aggarwal Kitchen,Hyderabad,South Indian,3.6,1
+REST2129,"Karpe, Dave and Buch Kitchen",Bengaluru,Chinese,3.7,1
+REST2130,Choudhary PLC Kitchen,Hyderabad,Pizza,4.0,1
+REST2131,"Agrawal, Natt and Chowdhury Kitchen",Hyderabad,South Indian,3.9,0
+REST2132,"Dara, Mital and Menon Kitchen",Delhi,South Indian,3.6,1
+REST2133,Dani-Ganesh Kitchen,Bengaluru,Burgers,4.3,1
+REST2134,Pradhan-Kohli Kitchen,Pune,Pizza,4.0,1
+REST2135,Deshmukh and Sons Kitchen,Delhi,Desserts,4.9,1
+REST2136,Wason-Kadakia Kitchen,Hyderabad,Chinese,3.4,0
+REST2137,"Bakshi, Mody and Toor Kitchen",Hyderabad,North Indian,4.5,1
+REST2138,Oza-Kala Kitchen,Hyderabad,Desserts,3.8,1
+REST2139,Sama-Badal Kitchen,Mumbai,Biryani,4.5,1
+REST2140,Brar-Arya Kitchen,Chennai,South Indian,4.6,1
+REST2141,"Dalal, Nair and Dasgupta Kitchen",Delhi,Burgers,3.4,1
+REST2142,Natarajan-Varma Kitchen,Delhi,Street Food,4.1,1
+REST2143,Kata Inc Kitchen,Chennai,Desserts,4.2,1
+REST2144,Dara Ltd Kitchen,Delhi,Burgers,4.7,1
+REST2145,Dugal-Lata Kitchen,Pune,Biryani,4.8,1
+REST2146,Sura-Chadha Kitchen,Pune,Chinese,3.6,1
+REST2147,Dyal and Sons Kitchen,Delhi,South Indian,3.4,1
+REST2148,"Raj, Khosla and Narang Kitchen",Chennai,Desserts,3.8,1
+REST2149,"Randhawa, Buch and Rajan Kitchen",Chennai,Desserts,3.8,0
+REST2150,Radhakrishnan-Dass Kitchen,Pune,Chinese,4.1,0
+REST2151,"Ganesan, Basu and Nagi Kitchen",Delhi,Chinese,3.4,0
+REST2152,Wali PLC Kitchen,Chennai,North Indian,4.7,1
+REST2153,Rau Group Kitchen,Hyderabad,Chinese,3.4,0
+REST2154,Mall-Soman Kitchen,Chennai,Street Food,3.8,0
+REST2155,"Thakur, Sachdev and Walia Kitchen",Hyderabad,Street Food,4.0,1
+REST2156,"Pai, Balasubramanian and Cheema Kitchen",Chennai,North Indian,4.6,1
+REST2157,Chaudry Group Kitchen,Delhi,North Indian,3.5,1
+REST2158,"Bhatt, Kara and Pathak Kitchen",Mumbai,Street Food,4.1,0
+REST2159,"Gola, Dugar and Dass Kitchen",Chennai,South Indian,4.1,1
+REST2160,Subramanian and Sons Kitchen,Chennai,Burgers,4.1,1
+REST2161,"Bansal, Seth and Sehgal Kitchen",Pune,Street Food,4.1,0
+REST2162,Borde-Bajwa Kitchen,Bengaluru,Pizza,3.6,1
+REST2163,Doctor-Karpe Kitchen,Hyderabad,Biryani,3.7,1
+REST2164,Wable-Mangal Kitchen,Hyderabad,South Indian,4.6,1
+REST2165,Mannan Inc Kitchen,Mumbai,Burgers,4.7,0
+REST2166,"Loke, Rao and Sarna Kitchen",Mumbai,Chinese,4.6,1
+REST2167,Zachariah-Balan Kitchen,Bengaluru,Burgers,4.1,1
+REST2168,Shenoy Inc Kitchen,Delhi,Biryani,3.6,1
+REST2169,Borra-Kalla Kitchen,Chennai,South Indian,3.3,0
+REST2170,"Sahota, Bhargava and Kota Kitchen",Bengaluru,Biryani,4.7,1
+REST2171,Som-Andra Kitchen,Pune,Chinese,3.5,1
+REST2172,Mand-Lad Kitchen,Mumbai,Desserts,4.0,1
+REST2173,Sarna-Ramakrishnan Kitchen,Pune,Desserts,3.8,1
+REST2174,Dyal-Gour Kitchen,Pune,South Indian,3.8,1
+REST2175,Kade Group Kitchen,Pune,Burgers,3.9,0
+REST2176,Palan-Dayal Kitchen,Delhi,North Indian,4.7,1
+REST2177,Shankar Inc Kitchen,Pune,Street Food,4.3,1
+REST2178,Shere and Sons Kitchen,Bengaluru,Desserts,3.4,0
+REST2179,Madan LLC Kitchen,Mumbai,Street Food,3.5,1
+REST2180,Pall-Sunder Kitchen,Delhi,Chinese,4.1,0
+REST2181,Dhingra and Sons Kitchen,Delhi,North Indian,3.1,0
+REST2182,Viswanathan Ltd Kitchen,Bengaluru,South Indian,4.9,1
+REST2183,"Sood, Lanka and Walia Kitchen",Hyderabad,Street Food,3.0,0
+REST2184,"Deo, Jayaraman and Gour Kitchen",Mumbai,Chinese,4.8,1
+REST2185,"Magar, Oommen and Srinivasan Kitchen",Mumbai,Biryani,3.2,1
+REST2186,Sule PLC Kitchen,Delhi,South Indian,3.7,1
+REST2187,"Pillai, Sami and Dhingra Kitchen",Bengaluru,Desserts,4.3,1
+REST2188,Loyal Ltd Kitchen,Hyderabad,South Indian,4.4,1
+REST2189,Prashad-Shukla Kitchen,Mumbai,Street Food,3.2,1
+REST2190,Oza Group Kitchen,Chennai,Street Food,3.0,1
+REST2191,Nath and Sons Kitchen,Bengaluru,Desserts,4.4,0
+REST2192,Mann-Sabharwal Kitchen,Bengaluru,Pizza,3.8,1
+REST2193,"Bajaj, Ganesan and Buch Kitchen",Bengaluru,Burgers,3.7,1
+REST2194,"Dara, Merchant and Devan Kitchen",Mumbai,Desserts,4.5,1
+REST2195,Raja and Sons Kitchen,Pune,Chinese,3.1,1
+REST2196,"Gala, Ghosh and Master Kitchen",Chennai,Chinese,3.9,1
+REST2197,Raja Ltd Kitchen,Pune,Chinese,4.8,0
+REST2198,Kaul-Dass Kitchen,Mumbai,South Indian,4.8,1
+REST2199,Kurian-Gill Kitchen,Bengaluru,Desserts,3.7,0
